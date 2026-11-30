@@ -105,7 +105,7 @@ def evaluate_section(
 
     for line_no, raw_line in scoped_lines:
         stripped = raw_line.strip()
-        if not stripped.startswith("|") or stripped.startswith("| API ") or stripped.startswith("| ---"):
+        if not stripped.startswith("|") or stripped.startswith("| API ") or set(stripped.replace("|", "").replace(":", "").replace("-", "").strip()) == set():
             continue
 
         match = ROW_PATTERN.match(stripped)

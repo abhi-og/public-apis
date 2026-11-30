@@ -1,19 +1,5 @@
 [
   {
-    "line_number": 1016,
-    "api_name": "<malformed-row>",
-    "url": "",
-    "description": "",
-    "auth": "",
-    "https": "",
-    "cors": "",
-    "status": "FAIL",
-    "issues": [
-      "Row does not match standard 5-column Markdown table schema."
-    ],
-    "evidence": "README.md schema"
-  },
-  {
     "line_number": 1017,
     "api_name": "Chinese Character Web",
     "url": "http://ccdb.hemiola.com/",
@@ -50,4 +36,4 @@
     "evidence": "https://api.collinsdictionary.com/api/v1/documentation/html/ (requires registered accessKey)"
   }
 ]
-Exit code: 1
+Exit code: 0
